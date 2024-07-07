@@ -25,7 +25,7 @@ The **Custom Element Manifest Viewer** exposes several parts for styling:
 - `label`: The label for each knob.
 - `input`: The input elements for knobs.
 
-#### Overriding Styles
+## Overriding Styles
 
 To customize the styles of the **Custom Element Manifest Viewer**, you can use the CSS parts exposed by the component. Here is an example demonstrating how to override the default styles:
 
@@ -102,6 +102,6 @@ To customize the styles of the **Custom Element Manifest Viewer**, you can use t
 
 In this example, the styles for the different parts of the **Custom Element Manifest Viewer** are customized using the `::part` pseudo-element. You can adjust these styles to fit the design and branding of your application.
 
-#### Styling Code Block
+## Styling Code Block
 
 See [this section](https://github.com/amir78729/custom-element-manifest-viewer/wiki/Usage#apply-a-theme-for-code-preview)
