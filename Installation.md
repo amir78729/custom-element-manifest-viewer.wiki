@@ -3,19 +3,19 @@ The library is published on NPM registry and you can use it in your project usin
 ## pnpm
 
 ```shell
-pnpm i custom-element-manifest-viewer 
+pnpm i cemnama
 ```
 
 ## yarn
 
 
 ```shell
-yarn add custom-element-manifest-viewer
+yarn add cemnama
 ```
 
 ## npm
 
 
 ```shell
-npm i custom-element-manifest-viewer
+npm i cemnama
 ```
