@@ -8,6 +8,55 @@ To use the Custom Element Manifest Viewer, you need to link it to a [manifest fi
 ### Add Configuration
 
 Optionally, you can also link a configuration JSON file to set the component's default values and slot options using the `config` attribute. 
+
+#### Properties Default Values Configuration
+
+Each component object can have a `propertyDefaultValues` field with a value of pairs of keys and values:
+
+```json
+{
+  "component-name": {
+    "propertyDefaultValues": {
+      "a-property": "property-default-value",
+      "a-numeral-property": 123,
+      "an-array-property": [1, 2, 3]
+    }
+  }
+}
+```
+
+> [!WARNING]
+> The property names should also participate in the manifest file.
+
+#### Slots Sample Values Configuration
+
+You can also give users the ability to select an option for each slot using the  `slotKnobs` field. The option are going to be used an the `innerHtml` of the slot.
+
+> [!NOTE]
+> When the slot has only one option, it's knob is not going to be accessible for the user.
+
+> [!TIP]
+> When the slot is not going to have the `slot` attribute, we name it `default`
+
+```json
+{
+  "component-name": {
+    "slotKnobs": {
+      "default": {
+        "option-1": "value-1",
+        "option-2": "value-2",
+      },
+      "another-slot": {
+        "option-1": "<p slot=\"another-slot\">1</p>",
+        "option-2": "<p slot=\"another-slot\">2</p>",
+        "option-3": "<p slot=\"another-slot\">3</p>"
+      },
+    }
+  }
+```
+
+
+
 Here's an example of a config file:
 
 ```json
@@ -29,9 +78,9 @@ Here's an example of a config file:
         "bold": "<b>A BOLD TEXT!</b>",
       },
       "start-icon": {
-        "sm icon": "<my-fancy-icon size=\"sm\"></my-fancy-icon>",
-        "md icon": "<my-fancy-icon size=\"md\"></my-fancy-icon>",
-        "lg icon": "<my-fancy-icon size=\"lg\"></my-fancy-icon>"
+        "sm icon": "<my-fancy-icon slot=\"start-icon\" size=\"sm\"></my-fancy-icon>",
+        "md icon": "<my-fancy-icon slot=\"start-icon\" size=\"md\"></my-fancy-icon>",
+        "lg icon": "<my-fancy-icon slot=\"start-icon\" size=\"lg\"></my-fancy-icon>"
       },
     }
   }
