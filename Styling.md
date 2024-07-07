@@ -101,3 +101,7 @@ To customize the styles of the **Custom Element Manifest Viewer**, you can use t
 ```
 
 In this example, the styles for the different parts of the **Custom Element Manifest Viewer** are customized using the `::part` pseudo-element. You can adjust these styles to fit the design and branding of your application.
+
+#### Styling Code Block
+
+See [this section](https://github.com/amir78729/custom-element-manifest-viewer/wiki/Usage#apply-a-theme-for-code-preview)
